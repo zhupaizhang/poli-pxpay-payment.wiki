@@ -5,9 +5,11 @@
 请求必带商户信息：PxPay_Userid，PxPay_Key
 
 正式环境API地址：https://sec.paymentexpress.com/pxaccess/pxpay.aspx
+
 测试环境API地址：https://uat.paymentexpress.com/pxaccess/pxpay.aspx
 
 Demo 以及 pxpay2.0 官方封装的类下载地址：
+
 https://www.paymentexpress.com/developer-e-commerce-paymentexpress-hosted-pxpay
 
 
