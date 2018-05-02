@@ -33,5 +33,6 @@ curl_setopt( $ch, CURLOPT_CAINFO, "ca-bundle.crt");
 
 **iBank访问详细信息 - 模拟已完成和已取消的付款**
 **iBank访问详细信息 - 模拟收据未验证的付款**
+
 注册POLI，他们会发过来
 
