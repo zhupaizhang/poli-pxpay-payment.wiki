@@ -23,7 +23,7 @@
 |14104|	POLi Link has expired(POLi Link已过期)|您的POLi链接已过期或POLi链接的过期日期已设置|
 |14151|POLi Link has been fully paid(POLi Link已全额付款)|此POLi链接已全额付款|
 
-####银行/最终用户常见错误
+#### 银行/最终用户常见错误
 |错误代码|错误名称|描述|
 |:-----  |:-----|-----                           |
 |4001 |	Unknown error (related to bank or merchant)(未知错误（与银行或商家有关） |由于银行或商户POLi账户的技术问题，POLi无法继续。 您可能想重试，如果错误仍然存​​在，请联系您正在付款的商家|
