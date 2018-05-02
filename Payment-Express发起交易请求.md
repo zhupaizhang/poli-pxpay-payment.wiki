@@ -1,7 +1,8 @@
-####发起一个交易
+#### 发起一个交易
 以下示例是基于ThinkPHP 5.1 版本开发，对接的接口是Pxpay2.0
 
 #### 请求URL:
+https://uat.paymentexpress.com/pxaccess/pxpay.aspx
 
 #### 请求参数:
 
