@@ -1,4 +1,4 @@
-#POLI Payment
+# POLI Payment
 
 #### 基本认证
 基本认证是通过使用 MerchantCode(商家代码)/AuthenticationCode(认证码) 对来唯一且安全地识别POLi商家的手段。 
@@ -12,7 +12,7 @@
         And put it as the 'Authorization' header, with the word 'Basic' in-front of it:
         Authorization: Basic TWVyY2hhbnRDb2RlOkF1dGhlbnRpY2F0aW9uQ29kZQ==
 ```
-####具体PHP请求
+#### 具体PHP请求
 
 ```
  $auth = base64_encode('MerchantCode:AuthenticationCode');
@@ -23,7 +23,7 @@
 > 警告：无论何时传送给我们的POLi API，都一定要包含此标题。包含在Header中
 
 
-####curl需要用到一个请求包
+#### curl需要用到一个请求包
 下载地址：https://raw.githubusercontent.com/bagder/ca-bundle/master/ca-bundle.crt
 ```
 curl_setopt( $ch, CURLOPT_CAINFO, "ca-bundle.crt");
